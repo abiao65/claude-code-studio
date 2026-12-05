@@ -1,0 +1,684 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="7764" viewBox="0 0 780 7764" font-family="-apple-system, Helvetica, Arial, sans-serif">
+<rect width="780" height="7764" fill="#FFFFFF"/>
+<text x="24" y="46" font-size="26" font-weight="700" fill="#18181B">SummerCloude studio — feature map</text>
+<text x="24" y="70" font-size="14" fill="#52525B">87 features: 73 live (40 not proved), 3 to come that are our own, 9 to come with competitors not checked</text>
+<text x="24" y="90" font-size="14" fill="#52525B">yet, 2 skipped. Drawn 6 Dec 2026.</text>
+<rect x="24" y="118" width="22" height="18" rx="5" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="53" y="132" font-size="14" fill="#3F3F46">Live</text>
+<rect x="106" y="118" width="22" height="18" rx="5" fill="#E1ECFB" stroke="#2F6FDB" stroke-width="2"/>
+<text x="135" y="132" font-size="14" fill="#3F3F46">Being built</text>
+<rect x="242" y="118" width="22" height="18" rx="5" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="271" y="132" font-size="14" fill="#3F3F46">Planned</text>
+<rect x="347" y="118" width="22" height="18" rx="5" fill="#F0F0F2" stroke="#9A9AA3" stroke-width="2"/>
+<text x="376" y="132" font-size="14" fill="#3F3F46">Idea, no version yet</text>
+<rect x="551" y="118" width="22" height="18" rx="5" fill="#FFFFFF" stroke="#C4C4CC" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="580" y="132" font-size="14" fill="#3F3F46">Skipped</text>
+<rect x="24" y="148" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="36" y="164" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="56" y="164" font-size="14" fill="#3F3F46">a competitor has it, we do not yet</text>
+<rect x="338" y="148" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="350" y="164" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<text x="370" y="164" font-size="14" fill="#3F3F46">a competitor has it too</text>
+<rect x="24" y="178" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="76" y="194" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<text x="136" y="194" font-size="14" fill="#3F3F46">live, but no proof it works</text>
+<text x="24" y="226" font-size="14" font-weight="600" fill="#18181B">Competitors: A = Lauren Tan&#x27;s pstack · B = Garry Tan&#x27;s setup</text>
+<rect x="24" y="252" width="732" height="40" rx="10" fill="#18181B"/>
+<text x="40" y="279" font-size="19" font-weight="700" fill="#FFFFFF">Version 6.0</text>
+<text x="740" y="278" font-size="15" fill="#D4D4D8" text-anchor="end">live</text>
+<rect x="24" y="304" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="326" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="350" font-size="18" font-weight="600" fill="#14532D">Secrets never in code, commits</text>
+<text x="37" y="373" font-size="18" font-weight="600" fill="#14532D">or chat</text>
+<text x="37" y="404" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="424" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="396" y="304" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="326" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="350" font-size="18" font-weight="600" fill="#14532D">Servers fail closed, keep AI</text>
+<text x="409" y="373" font-size="18" font-weight="600" fill="#14532D">prompts private and rate-limit</text>
+<text x="409" y="396" font-size="18" font-weight="600" fill="#14532D">every endpoint</text>
+<text x="409" y="427" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="431" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="447" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="449" width="360" height="110" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="471" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="495" font-size="18" font-weight="600" fill="#14532D">No spending without Owner&#x27;s OK</text>
+<text x="37" y="526" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="546" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-23</text>
+<rect x="396" y="472" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="494" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="518" font-size="18" font-weight="600" fill="#14532D">Cost checked wherever it</text>
+<text x="409" y="541" font-size="18" font-weight="600" fill="#14532D">applies, before anything that</text>
+<text x="409" y="564" font-size="18" font-weight="600" fill="#14532D">could cost money</text>
+<text x="409" y="595" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="599" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="615" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="571" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="593" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="617" font-size="18" font-weight="600" fill="#14532D">Payment tests never use real</text>
+<text x="37" y="640" font-size="18" font-weight="600" fill="#14532D">money</text>
+<text x="37" y="671" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="675" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="691" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="640" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="662" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="686" font-size="18" font-weight="600" fill="#14532D">Bundle IDs only under the</text>
+<text x="409" y="709" font-size="18" font-weight="600" fill="#14532D">company&#x27;s Apple team</text>
+<text x="409" y="740" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="760" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="24" y="716" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="738" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="762" font-size="18" font-weight="600" fill="#14532D">Agents test only on sample</text>
+<text x="37" y="785" font-size="18" font-weight="600" fill="#14532D">data; on live sites they only</text>
+<text x="37" y="808" font-size="18" font-weight="600" fill="#14532D">read</text>
+<text x="37" y="839" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="843" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="859" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="785" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="807" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="831" font-size="18" font-weight="600" fill="#14532D">Only Owner&#x27;s own words in the</text>
+<text x="409" y="854" font-size="18" font-weight="600" fill="#14532D">chat count as instructions</text>
+<text x="409" y="885" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="905" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="24" y="884" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="906" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="930" font-size="18" font-weight="600" fill="#14532D">The researcher is sealed: web</text>
+<text x="37" y="953" font-size="18" font-weight="600" fill="#14532D">only, no files or commands</text>
+<text x="37" y="984" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="1004" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="396" y="930" width="360" height="225" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="952" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="976" font-size="18" font-weight="600" fill="#14532D">Checkers have no edit tools</text>
+<text x="409" y="999" font-size="18" font-weight="600" fill="#14532D">and only report; a fence</text>
+<text x="409" y="1022" font-size="18" font-weight="600" fill="#14532D">refuses their accidental</text>
+<text x="409" y="1045" font-size="18" font-weight="600" fill="#14532D">writes, installs and pushes (a</text>
+<text x="409" y="1068" font-size="18" font-weight="600" fill="#14532D">boundary only after the</text>
+<text x="409" y="1091" font-size="18" font-weight="600" fill="#14532D">sandbox trial)</text>
+<text x="409" y="1122" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="1142" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="24" y="1029" width="360" height="205" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="1051" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="1075" font-size="18" font-weight="600" fill="#14532D">Pushes, deploys, uploads,</text>
+<text x="37" y="1098" font-size="18" font-weight="600" fill="#14532D">purchases and paid calls wait</text>
+<text x="37" y="1121" font-size="18" font-weight="600" fill="#14532D">for Owner&#x27;s OK at a prompt, in</text>
+<text x="37" y="1144" font-size="18" font-weight="600" fill="#14532D">every wording the guard can</text>
+<text x="37" y="1167" font-size="18" font-weight="600" fill="#14532D">read; what it can&#x27;t see is</text>
+<text x="37" y="1190" font-size="18" font-weight="600" fill="#14532D">left to auto mode&#x27;s rule</text>
+<text x="37" y="1221" font-size="13" fill="#6B7280">only us</text>
+<rect x="267" y="1205" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="1221" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="1167" width="360" height="159" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="1189" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="1213" font-size="18" font-weight="600" fill="#14532D">The studio&#x27;s two private repos</text>
+<text x="409" y="1236" font-size="18" font-weight="600" fill="#14532D">back up to GitHub without</text>
+<text x="409" y="1259" font-size="18" font-weight="600" fill="#14532D">asking; every other push still</text>
+<text x="409" y="1282" font-size="18" font-weight="600" fill="#14532D">asks</text>
+<text x="409" y="1313" font-size="13" fill="#6B7280">only us</text>
+<text x="743" y="1313" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 23 Nov 2026</text>
+<rect x="24" y="1246" width="360" height="202" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="1268" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="1292" font-size="18" font-weight="600" fill="#14532D">Claude&#x27;s Read and Edit tools</text>
+<text x="37" y="1315" font-size="18" font-weight="600" fill="#14532D">can&#x27;t open secret files, the</text>
+<text x="37" y="1338" font-size="18" font-weight="600" fill="#14532D">usual shell readers are</text>
+<text x="37" y="1361" font-size="18" font-weight="600" fill="#14532D">refused, and every commit is</text>
+<text x="37" y="1384" font-size="18" font-weight="600" fill="#14532D">scanned for secrets</text>
+<text x="37" y="1415" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="1419" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="1435" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="1338" width="360" height="136" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="1360" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="1384" font-size="18" font-weight="600" fill="#14532D">Chrome, desktop control,</text>
+<text x="409" y="1407" font-size="18" font-weight="600" fill="#14532D">scheduling and settings tools</text>
+<text x="409" y="1430" font-size="18" font-weight="600" fill="#14532D">ask Owner first</text>
+<text x="409" y="1461" font-size="13" fill="#6B7280">only us</text>
+<text x="743" y="1461" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 20 Nov 2026</text>
+<rect x="24" y="1460" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="1482" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="1506" font-size="18" font-weight="600" fill="#14532D">No chat can switch every check</text>
+<text x="37" y="1529" font-size="18" font-weight="600" fill="#14532D">off</text>
+<text x="37" y="1560" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="1580" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="396" y="1486" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="1508" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="1532" font-size="18" font-weight="600" fill="#14532D">A new chat&#x27;s first line is its</text>
+<text x="409" y="1555" font-size="18" font-weight="600" fill="#14532D">name, answered &quot;Ready.&quot;</text>
+<text x="409" y="1586" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="1606" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="24" y="1605" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="1627" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="37" y="1651" font-size="18" font-weight="600" fill="#14532D">Short answers, the answer</text>
+<text x="37" y="1674" font-size="18" font-weight="600" fill="#14532D">first</text>
+<text x="37" y="1705" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="1709" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="1725" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="1631" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="1653" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="1677" font-size="18" font-weight="600" fill="#14532D">Commands given whole, one per</text>
+<text x="409" y="1700" font-size="18" font-weight="600" fill="#14532D">box, runnable from any folder</text>
+<text x="409" y="1731" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="1751" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="24" y="1750" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="1772" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="37" y="1796" font-size="18" font-weight="600" fill="#14532D">Notes that load when the work</text>
+<text x="37" y="1819" font-size="18" font-weight="600" fill="#14532D">needs them</text>
+<text x="37" y="1850" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="1870" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-23</text>
+<rect x="396" y="1776" width="360" height="179" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="1798" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="1822" font-size="18" font-weight="600" fill="#14532D">Project work stays in its</text>
+<text x="409" y="1845" font-size="18" font-weight="600" fill="#14532D">project&#x27;s folder, never loose</text>
+<text x="409" y="1868" font-size="18" font-weight="600" fill="#14532D">in Summercloude or the home</text>
+<text x="409" y="1891" font-size="18" font-weight="600" fill="#14532D">folder</text>
+<text x="409" y="1922" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="1926" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="1942" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="1895" width="360" height="179" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="1917" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="37" y="1941" font-size="18" font-weight="600" fill="#14532D">A guard refuses anything new</text>
+<text x="37" y="1964" font-size="18" font-weight="600" fill="#14532D">loose in Summercloude or the</text>
+<text x="37" y="1987" font-size="18" font-weight="600" fill="#14532D">home folder, and asks before a</text>
+<text x="37" y="2010" font-size="18" font-weight="600" fill="#14532D">new project folder</text>
+<text x="37" y="2041" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="2061" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 20 Nov 2026</text>
+<rect x="396" y="1967" width="360" height="202" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="1989" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="2013" font-size="18" font-weight="600" fill="#14532D">We only do the right things:</text>
+<text x="409" y="2036" font-size="18" font-weight="600" fill="#14532D">every job serves Owner&#x27;s goals</text>
+<text x="409" y="2059" font-size="18" font-weight="600" fill="#14532D">or the business that funds it,</text>
+<text x="409" y="2082" font-size="18" font-weight="600" fill="#14532D">and Claude corrects him with</text>
+<text x="409" y="2105" font-size="18" font-weight="600" fill="#14532D">evidence</text>
+<text x="409" y="2136" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="2140" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="2156" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="2086" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="2108" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="37" y="2132" font-size="18" font-weight="600" fill="#14532D">What Owner decided changes</text>
+<text x="37" y="2155" font-size="18" font-weight="600" fill="#14532D">only on his yes, shown old to</text>
+<text x="37" y="2178" font-size="18" font-weight="600" fill="#14532D">new</text>
+<text x="37" y="2209" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="2213" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="2229" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="2181" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="2203" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="2227" font-size="18" font-weight="600" fill="#14532D">A machine refuses a submission</text>
+<text x="409" y="2250" font-size="18" font-weight="600" fill="#14532D">that differs from what Owner</text>
+<text x="409" y="2273" font-size="18" font-weight="600" fill="#14532D">decided</text>
+<text x="409" y="2304" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="2324" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="24" y="2254" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="2276" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="37" y="2300" font-size="18" font-weight="600" fill="#14532D">Owner talks only to the main</text>
+<text x="37" y="2323" font-size="18" font-weight="600" fill="#14532D">chat, which hands the work to</text>
+<text x="37" y="2346" font-size="18" font-weight="600" fill="#14532D">other chats</text>
+<text x="37" y="2377" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="2381" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="2397" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="2349" width="360" height="113" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="2371" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="2395" font-size="18" font-weight="600" fill="#14532D">Steps Owner always approves</text>
+<text x="409" y="2418" font-size="18" font-weight="600" fill="#14532D">stop being asked</text>
+<rect x="409" y="2433" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="421" y="2449" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">B</text>
+<rect x="639" y="2433" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="2449" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="2422" width="360" height="136" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="2444" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="37" y="2468" font-size="18" font-weight="600" fill="#14532D">The rules file stays under 200</text>
+<text x="37" y="2491" font-size="18" font-weight="600" fill="#14532D">lines; procedures load when</text>
+<text x="37" y="2514" font-size="18" font-weight="600" fill="#14532D">their work starts</text>
+<text x="37" y="2545" font-size="13" fill="#6B7280">only us</text>
+<text x="371" y="2545" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 22 Nov 2026</text>
+<rect x="396" y="2474" width="360" height="113" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="2496" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">EVERY CHAT</text>
+<text x="409" y="2520" font-size="18" font-weight="600" fill="#14532D">A chat started on older rules</text>
+<text x="409" y="2543" font-size="18" font-weight="600" fill="#14532D">is told</text>
+<text x="409" y="2574" font-size="13" fill="#6B7280">only us</text>
+<text x="743" y="2574" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 20 Nov 2026</text>
+<rect x="24" y="2570" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="2592" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER STARTS</text>
+<text x="37" y="2616" font-size="18" font-weight="600" fill="#14532D">Owner states the goal, who it</text>
+<text x="37" y="2639" font-size="18" font-weight="600" fill="#14532D">is for and why, in the main</text>
+<text x="37" y="2662" font-size="18" font-weight="600" fill="#14532D">chat</text>
+<text x="37" y="2693" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="2713" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="396" y="2599" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="2621" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="2645" font-size="18" font-weight="600" fill="#14532D">Competitors&#x27; features</text>
+<text x="409" y="2668" font-size="18" font-weight="600" fill="#14532D">researched, with a</text>
+<text x="409" y="2691" font-size="18" font-weight="600" fill="#14532D">recommendation for each</text>
+<text x="409" y="2722" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="2742" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-20</text>
+<rect x="24" y="2738" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="2760" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="37" y="2784" font-size="18" font-weight="600" fill="#14532D">How others solved a problem,</text>
+<text x="37" y="2807" font-size="18" font-weight="600" fill="#14532D">after 2 failed fixes</text>
+<text x="37" y="2838" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="2842" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="2858" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="2767" width="360" height="225" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="2789" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="2813" font-size="18" font-weight="600" fill="#14532D">All competitors&#x27; reviews read:</text>
+<text x="409" y="2836" font-size="18" font-weight="600" fill="#14532D">what users praise is the</text>
+<text x="409" y="2859" font-size="18" font-weight="600" fill="#14532D">baseline we match, and every</text>
+<text x="409" y="2882" font-size="18" font-weight="600" fill="#14532D">complaint goes to Owner, who</text>
+<text x="409" y="2905" font-size="18" font-weight="600" fill="#14532D">picks the better features that</text>
+<text x="409" y="2928" font-size="18" font-weight="600" fill="#14532D">win users</text>
+<text x="409" y="2959" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="2963" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="2979" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="2883" width="360" height="179" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="2905" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="37" y="2929" font-size="18" font-weight="600" fill="#14532D">The strongest competitors&#x27;</text>
+<text x="37" y="2952" font-size="18" font-weight="600" fill="#14532D">pricing compared from the</text>
+<text x="37" y="2975" font-size="18" font-weight="600" fill="#14532D">first research; we follow or</text>
+<text x="37" y="2998" font-size="18" font-weight="600" fill="#14532D">improve it, Owner decides</text>
+<text x="37" y="3029" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="3049" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-20</text>
+<rect x="396" y="3004" width="360" height="136" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="3026" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="3050" font-size="18" font-weight="600" fill="#14532D">Each new version starts from</text>
+<text x="409" y="3073" font-size="18" font-weight="600" fill="#14532D">the app&#x27;s own reviews, crash</text>
+<text x="409" y="3096" font-size="18" font-weight="600" fill="#14532D">counts and server errors</text>
+<text x="409" y="3127" font-size="13" fill="#6B7280">only us</text>
+<rect x="639" y="3111" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="3127" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="3074" width="360" height="136" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="3096" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="37" y="3120" font-size="18" font-weight="600" fill="#14532D">Each month, ideas from the</text>
+<text x="37" y="3143" font-size="18" font-weight="600" fill="#14532D">best builders&#x27; public stacks</text>
+<text x="37" y="3166" font-size="18" font-weight="600" fill="#14532D">proposed for the next version</text>
+<rect x="37" y="3181" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="49" y="3197" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">B</text>
+<rect x="267" y="3181" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="3197" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="3152" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="3174" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="3198" font-size="18" font-weight="600" fill="#14532D">A feature list and pictures</text>
+<text x="409" y="3221" font-size="18" font-weight="600" fill="#14532D">for every app and site</text>
+<text x="409" y="3252" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="3272" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 22 Nov 2026</text>
+<rect x="24" y="3222" width="360" height="110" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="3244" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="37" y="3268" font-size="18" font-weight="600" fill="#14532D">A page for each main feature</text>
+<text x="37" y="3299" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="3319" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 13 Nov 2026</text>
+<rect x="396" y="3297" width="360" height="136" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="3319" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="3343" font-size="18" font-weight="600" fill="#14532D">Each map opens with the</text>
+<text x="409" y="3366" font-size="18" font-weight="600" fill="#14532D">product&#x27;s vision, which agents</text>
+<text x="409" y="3389" font-size="18" font-weight="600" fill="#14532D">and reviewers judge by</text>
+<rect x="409" y="3404" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="421" y="3420" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="639" y="3404" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="3420" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="3344" width="360" height="179" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="3366" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="37" y="3390" font-size="18" font-weight="600" fill="#14532D">Maps follow each user&#x27;s</text>
+<text x="37" y="3413" font-size="18" font-weight="600" fill="#14532D">journey, plus a Protect area</text>
+<text x="37" y="3436" font-size="18" font-weight="600" fill="#14532D">that covers the studio&#x27;s</text>
+<text x="37" y="3459" font-size="18" font-weight="600" fill="#14532D">10-area Protect checklist</text>
+<text x="37" y="3490" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="3494" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="3510" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="3445" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="3467" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="3491" font-size="18" font-weight="600" fill="#14532D">Drawn screens of the app or</text>
+<text x="409" y="3514" font-size="18" font-weight="600" fill="#14532D">site, made from the feature</text>
+<text x="409" y="3537" font-size="18" font-weight="600" fill="#14532D">map</text>
+<text x="409" y="3568" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="3572" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="3588" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="3535" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="3557" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER APPROVES THE MAP</text>
+<text x="37" y="3581" font-size="18" font-weight="600" fill="#14532D">Owner decides each row&#x27;s</text>
+<text x="37" y="3604" font-size="18" font-weight="600" fill="#14532D">decision and version</text>
+<text x="37" y="3635" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="3655" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="396" y="3613" width="360" height="179" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="3635" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER APPROVES THE MAP</text>
+<text x="409" y="3659" font-size="18" font-weight="600" fill="#14532D">The map comes to Owner as one</text>
+<text x="409" y="3682" font-size="18" font-weight="600" fill="#14532D">page in plain English, with</text>
+<text x="409" y="3705" font-size="18" font-weight="600" fill="#14532D">the picture and the drawn</text>
+<text x="409" y="3728" font-size="18" font-weight="600" fill="#14532D">screens</text>
+<text x="409" y="3759" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="3763" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="3779" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="3680" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="3702" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER APPROVES THE MAP</text>
+<text x="37" y="3726" font-size="18" font-weight="600" fill="#14532D">A plain-English check before</text>
+<text x="37" y="3749" font-size="18" font-weight="600" fill="#14532D">Owner sees it</text>
+<text x="37" y="3780" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="3784" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="3800" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="3804" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="3826" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER APPROVES THE MAP</text>
+<text x="409" y="3850" font-size="18" font-weight="600" fill="#14532D">A second agent reads it before</text>
+<text x="409" y="3873" font-size="18" font-weight="600" fill="#14532D">Owner</text>
+<text x="409" y="3904" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="3908" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="3924" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="3825" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="3847" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PLANS</text>
+<text x="37" y="3871" font-size="18" font-weight="600" fill="#14532D">The plan is Claude&#x27;s: a second</text>
+<text x="37" y="3894" font-size="18" font-weight="600" fill="#14532D">agent checks it, then the job</text>
+<text x="37" y="3917" font-size="18" font-weight="600" fill="#14532D">is built without asking</text>
+<text x="37" y="3948" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="3968" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-23</text>
+<rect x="396" y="3949" width="360" height="202" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="3971" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PLANS</text>
+<text x="409" y="3995" font-size="18" font-weight="600" fill="#14532D">Risky work that changes no row</text>
+<text x="409" y="4018" font-size="18" font-weight="600" fill="#14532D">runs on its own: the security</text>
+<text x="409" y="4041" font-size="18" font-weight="600" fill="#14532D">checker reads its plan, and</text>
+<text x="409" y="4064" font-size="18" font-weight="600" fill="#14532D">nothing reaches users without</text>
+<text x="409" y="4087" font-size="18" font-weight="600" fill="#14532D">Owner&#x27;s go-live OK</text>
+<text x="409" y="4118" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="4138" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="24" y="3993" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="4015" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PLANS</text>
+<text x="37" y="4039" font-size="18" font-weight="600" fill="#14532D">Each plan pictures the real</text>
+<text x="37" y="4062" font-size="18" font-weight="600" fill="#14532D">user first</text>
+<text x="37" y="4093" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="4097" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="4113" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="4138" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="4160" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PLANS</text>
+<text x="37" y="4184" font-size="18" font-weight="600" fill="#14532D">Exact instructions done</text>
+<text x="37" y="4207" font-size="18" font-weight="600" fill="#14532D">without a map review</text>
+<text x="37" y="4238" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="4258" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-21</text>
+<rect x="396" y="4163" width="360" height="225" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="4185" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PLANS</text>
+<text x="409" y="4209" font-size="18" font-weight="600" fill="#14532D">Nothing reaches Owner</text>
+<text x="409" y="4232" font-size="18" font-weight="600" fill="#14532D">unverified: every proposal</text>
+<text x="409" y="4255" font-size="18" font-weight="600" fill="#14532D">rests on research, never</text>
+<text x="409" y="4278" font-size="18" font-weight="600" fill="#14532D">memory or a guess, and a check</text>
+<text x="409" y="4301" font-size="18" font-weight="600" fill="#14532D">at the end of every reply</text>
+<text x="409" y="4324" font-size="18" font-weight="600" fill="#14532D">catches one that doesn&#x27;t</text>
+<text x="409" y="4355" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="4375" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 20 Nov 2026</text>
+<rect x="24" y="4283" width="360" height="179" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="4305" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PLANS</text>
+<text x="37" y="4329" font-size="18" font-weight="600" fill="#14532D">A &quot;no&quot; names its search for</text>
+<text x="37" y="4352" font-size="18" font-weight="600" fill="#14532D">the opposite, and a check at</text>
+<text x="37" y="4375" font-size="18" font-weight="600" fill="#14532D">the end of every reply sends</text>
+<text x="37" y="4398" font-size="18" font-weight="600" fill="#14532D">back one that doesn&#x27;t</text>
+<text x="37" y="4429" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="4449" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-12-02</text>
+<rect x="396" y="4400" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="4422" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="409" y="4446" font-size="18" font-weight="600" fill="#14532D">The whole job built without</text>
+<text x="409" y="4469" font-size="18" font-weight="600" fill="#14532D">stopping to ask</text>
+<text x="409" y="4500" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="4504" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="4520" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="4474" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="4496" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="37" y="4520" font-size="18" font-weight="600" fill="#14532D">Standard questions decided by</text>
+<text x="37" y="4543" font-size="18" font-weight="600" fill="#14532D">Claude, naming the standard</text>
+<text x="37" y="4574" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="4578" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="4594" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="4545" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="4567" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="409" y="4591" font-size="18" font-weight="600" fill="#14532D">A restore point after each</text>
+<text x="409" y="4614" font-size="18" font-weight="600" fill="#14532D">proved part, secrets checked</text>
+<text x="409" y="4637" font-size="18" font-weight="600" fill="#14532D">first</text>
+<text x="409" y="4668" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="4672" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="4688" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="4619" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="4641" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="37" y="4665" font-size="18" font-weight="600" fill="#14532D">Every screen held to Apple&#x27;s</text>
+<text x="37" y="4688" font-size="18" font-weight="600" fill="#14532D">bar</text>
+<text x="37" y="4719" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="4723" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="4739" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="4713" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="4735" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="409" y="4759" font-size="18" font-weight="600" fill="#14532D">Every app asks for a rating</text>
+<text x="409" y="4782" font-size="18" font-weight="600" fill="#14532D">from version 1, with Apple&#x27;s</text>
+<text x="409" y="4805" font-size="18" font-weight="600" fill="#14532D">own prompt</text>
+<text x="409" y="4836" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="4840" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="4856" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="4764" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="4786" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="37" y="4810" font-size="18" font-weight="600" fill="#14532D">Other languages written fresh,</text>
+<text x="37" y="4833" font-size="18" font-weight="600" fill="#14532D">never translated</text>
+<text x="37" y="4864" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="4868" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="4884" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="4881" width="360" height="113" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="4903" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="409" y="4927" font-size="18" font-weight="600" fill="#14532D">Agents use the product as a</text>
+<text x="409" y="4950" font-size="18" font-weight="600" fill="#14532D">user would</text>
+<rect x="409" y="4965" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="421" y="4981" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="639" y="4965" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="4981" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="4909" width="360" height="136" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="4931" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="37" y="4955" font-size="18" font-weight="600" fill="#14532D">Each project runs on this Mac</text>
+<text x="37" y="4978" font-size="18" font-weight="600" fill="#14532D">in one command, on local</text>
+<text x="37" y="5001" font-size="18" font-weight="600" fill="#14532D">sample data only</text>
+<rect x="37" y="5016" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="49" y="5032" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="267" y="5016" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="5032" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="5006" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="5028" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="409" y="5052" font-size="18" font-weight="600" fill="#14532D">A second agent judges the</text>
+<text x="409" y="5075" font-size="18" font-weight="600" fill="#14532D">proof</text>
+<text x="409" y="5106" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="5110" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="5126" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="5057" width="360" height="113" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="5079" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="37" y="5103" font-size="18" font-weight="600" fill="#14532D">Specialist checkers for</text>
+<text x="37" y="5126" font-size="18" font-weight="600" fill="#14532D">security, wording and facts</text>
+<rect x="37" y="5141" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="49" y="5157" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<text x="371" y="5157" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="396" y="5151" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="5173" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="409" y="5197" font-size="18" font-weight="600" fill="#14532D">Paths a machine cannot reach</text>
+<text x="409" y="5220" font-size="18" font-weight="600" fill="#14532D">traced against the code</text>
+<text x="409" y="5251" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="5271" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-22</text>
+<rect x="24" y="5182" width="360" height="113" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="5204" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER&#x27;S PART</text>
+<text x="37" y="5228" font-size="18" font-weight="600" fill="#14532D">One short report by feature,</text>
+<text x="37" y="5251" font-size="18" font-weight="600" fill="#14532D">with the picture</text>
+<rect x="37" y="5266" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="49" y="5282" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="267" y="5266" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="5282" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="5296" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="5318" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER&#x27;S PART</text>
+<text x="409" y="5342" font-size="18" font-weight="600" fill="#14532D">Owner&#x27;s list holds only what</text>
+<text x="409" y="5365" font-size="18" font-weight="600" fill="#14532D">needs his hands or judgement</text>
+<text x="409" y="5396" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="5400" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="5416" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="5307" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="5329" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER&#x27;S PART</text>
+<text x="37" y="5353" font-size="18" font-weight="600" fill="#14532D">Postponed checks kept in</text>
+<text x="37" y="5376" font-size="18" font-weight="600" fill="#14532D">TEST-LEDGER.md and raised next</text>
+<text x="37" y="5399" font-size="18" font-weight="600" fill="#14532D">session</text>
+<text x="37" y="5430" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="5450" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-24</text>
+<rect x="396" y="5441" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="5463" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="409" y="5487" font-size="18" font-weight="600" fill="#14532D">Owner approves each push,</text>
+<text x="409" y="5510" font-size="18" font-weight="600" fill="#14532D">deploy, spend and submission</text>
+<text x="409" y="5541" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="5545" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="5561" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="5475" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="37" y="5497" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="37" y="5521" font-size="18" font-weight="600" fill="#14532D">App Store wording says what</text>
+<text x="37" y="5544" font-size="18" font-weight="600" fill="#14532D">the app gives</text>
+<text x="37" y="5575" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="371" y="5595" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-22</text>
+<rect x="396" y="5586" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="5608" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="409" y="5632" font-size="18" font-weight="600" fill="#14532D">An App Review check before</text>
+<text x="409" y="5655" font-size="18" font-weight="600" fill="#14532D">each submission</text>
+<text x="409" y="5686" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="5690" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="5706" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="5620" width="360" height="202" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="5642" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="37" y="5666" font-size="18" font-weight="600" fill="#14532D">We follow Apple&#x27;s review rules</text>
+<text x="37" y="5689" font-size="18" font-weight="600" fill="#14532D">and never ask Apple to bend</text>
+<text x="37" y="5712" font-size="18" font-weight="600" fill="#14532D">them: notes and replies give</text>
+<text x="37" y="5735" font-size="18" font-weight="600" fill="#14532D">facts, a rejection means we</text>
+<text x="37" y="5758" font-size="18" font-weight="600" fill="#14532D">change the app</text>
+<text x="37" y="5789" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="5793" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="5809" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="5731" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="5753" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="409" y="5777" font-size="18" font-weight="600" fill="#14532D">Notes and replies wait for an</text>
+<text x="409" y="5800" font-size="18" font-weight="600" fill="#14532D">App Review check, and known</text>
+<text x="409" y="5823" font-size="18" font-weight="600" fill="#14532D">requests to Apple are stopped</text>
+<text x="409" y="5854" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<text x="743" y="5874" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 19 Nov 2026</text>
+<rect x="24" y="5834" width="360" height="156" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="5856" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="37" y="5880" font-size="18" font-weight="600" fill="#14532D">A security check of the whole</text>
+<text x="37" y="5903" font-size="18" font-weight="600" fill="#14532D">product before each release,</text>
+<text x="37" y="5926" font-size="18" font-weight="600" fill="#14532D">and monthly for live ones</text>
+<text x="37" y="5957" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="5961" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="5977" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="5899" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="409" y="5921" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="409" y="5945" font-size="18" font-weight="600" fill="#14532D">The undo worked out before</text>
+<text x="409" y="5968" font-size="18" font-weight="600" fill="#14532D">every deploy</text>
+<text x="409" y="5999" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="639" y="6003" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="691" y="6019" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="24" y="6002" width="360" height="133" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="37" y="6024" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="37" y="6048" font-size="18" font-weight="600" fill="#14532D">Each chat&#x27;s learnings written</text>
+<text x="37" y="6071" font-size="18" font-weight="600" fill="#14532D">to Knowledge</text>
+<text x="37" y="6102" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="267" y="6106" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="319" y="6122" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="396" y="6044" width="360" height="113" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="409" y="6066" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="409" y="6090" font-size="18" font-weight="600" fill="#14532D">A repeated mistake becomes a</text>
+<text x="409" y="6113" font-size="18" font-weight="600" fill="#14532D">check a machine runs</text>
+<rect x="409" y="6128" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="421" y="6144" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<text x="743" y="6144" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 2026-11-25</text>
+<rect x="24" y="6179" width="732" height="40" rx="10" fill="#18181B"/>
+<text x="40" y="6206" font-size="19" font-weight="700" fill="#FFFFFF">Version 7.0</text>
+<text x="740" y="6205" font-size="15" fill="#D4D4D8" text-anchor="end">next</text>
+<rect x="24" y="6231" width="360" height="136" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="37" y="6253" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="6277" font-size="18" font-weight="600" fill="#6B4500">The studio&#x27;s own rules,</text>
+<text x="37" y="6300" font-size="18" font-weight="600" fill="#6B4500">agents, tools and settings</text>
+<text x="37" y="6323" font-size="18" font-weight="600" fill="#6B4500">can&#x27;t change without Owner</text>
+<text x="37" y="6354" font-size="13" fill="#6B7280">only us</text>
+<rect x="396" y="6231" width="360" height="228" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="409" y="6253" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="409" y="6277" font-size="18" font-weight="600" fill="#6B4500">More machine checks: a map</text>
+<text x="409" y="6300" font-size="18" font-weight="600" fill="#6B4500">page reaches Owner only after</text>
+<text x="409" y="6323" font-size="18" font-weight="600" fill="#6B4500">plan-critic and the</text>
+<text x="409" y="6346" font-size="18" font-weight="600" fill="#6B4500">plain-English check, pictures</text>
+<text x="409" y="6369" font-size="18" font-weight="600" fill="#6B4500">match the list, no merge</text>
+<text x="409" y="6392" font-size="18" font-weight="600" fill="#6B4500">before the judge, message</text>
+<text x="409" y="6415" font-size="18" font-weight="600" fill="#6B4500">length</text>
+<text x="409" y="6446" font-size="13" fill="#6B7280">only us</text>
+<rect x="24" y="6379" width="360" height="159" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="37" y="6401" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">SAFETY, IN EVERY STEP</text>
+<text x="37" y="6425" font-size="18" font-weight="600" fill="#6B4500">A sandbox trial: shell</text>
+<text x="37" y="6448" font-size="18" font-weight="600" fill="#6B4500">commands in Claude Code&#x27;s</text>
+<text x="37" y="6471" font-size="18" font-weight="600" fill="#6B4500">sandbox with a list of allowed</text>
+<text x="37" y="6494" font-size="18" font-weight="600" fill="#6B4500">sites</text>
+<text x="37" y="6525" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="396" y="6471" width="360" height="205" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="409" y="6493" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER STARTS</text>
+<text x="409" y="6517" font-size="18" font-weight="600" fill="#6B4500">Auto run: Owner sets the goal;</text>
+<text x="409" y="6540" font-size="18" font-weight="600" fill="#6B4500">Claude runs the studio&#x27;s</text>
+<text x="409" y="6563" font-size="18" font-weight="600" fill="#6B4500">steps, brings him each</text>
+<text x="409" y="6586" font-size="18" font-weight="600" fill="#6B4500">decision point, and repeats</text>
+<text x="409" y="6609" font-size="18" font-weight="600" fill="#6B4500">until the project is wrapped</text>
+<text x="409" y="6632" font-size="18" font-weight="600" fill="#6B4500">up and published</text>
+<text x="409" y="6663" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="24" y="6550" width="360" height="159" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="37" y="6572" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">OWNER STARTS</text>
+<text x="37" y="6596" font-size="18" font-weight="600" fill="#6B4500">A starter kit for new</text>
+<text x="37" y="6619" font-size="18" font-weight="600" fill="#6B4500">projects: folder, CLAUDE.md,</text>
+<text x="37" y="6642" font-size="18" font-weight="600" fill="#6B4500">features/, one-command local</text>
+<text x="37" y="6665" font-size="18" font-weight="600" fill="#6B4500">run, rating prompt row</text>
+<text x="37" y="6696" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="396" y="6688" width="360" height="136" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="409" y="6710" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE RESEARCHES AND MAPS</text>
+<text x="409" y="6734" font-size="18" font-weight="600" fill="#6B4500">Read-only crash counts and</text>
+<text x="409" y="6757" font-size="18" font-weight="600" fill="#6B4500">server errors, with keys Owner</text>
+<text x="409" y="6780" font-size="18" font-weight="600" fill="#6B4500">creates</text>
+<text x="409" y="6811" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="24" y="6721" width="360" height="205" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="37" y="6743" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="37" y="6767" font-size="18" font-weight="600" fill="#6B4500">Writing in the native</text>
+<text x="37" y="6790" font-size="18" font-weight="600" fill="#6B4500">language, never translating,</text>
+<text x="37" y="6813" font-size="18" font-weight="600" fill="#6B4500">is a hard rule for apps,</text>
+<text x="37" y="6836" font-size="18" font-weight="600" fill="#6B4500">websites, guides and</text>
+<text x="37" y="6859" font-size="18" font-weight="600" fill="#6B4500">everything else in more than</text>
+<text x="37" y="6882" font-size="18" font-weight="600" fill="#6B4500">one language</text>
+<text x="37" y="6913" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="396" y="6836" width="360" height="113" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="409" y="6858" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="409" y="6882" font-size="18" font-weight="600" fill="#6B4500">A test sign-in for websites</text>
+<text x="409" y="6905" font-size="18" font-weight="600" fill="#6B4500">with accounts</text>
+<text x="409" y="6936" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="24" y="6938" width="360" height="136" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="37" y="6960" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="37" y="6984" font-size="18" font-weight="600" fill="#6B4500">A trial run from goal to a</text>
+<text x="37" y="7007" font-size="18" font-weight="600" fill="#6B4500">local release of a throwaway</text>
+<text x="37" y="7030" font-size="18" font-weight="600" fill="#6B4500">site</text>
+<text x="37" y="7061" font-size="13" fill="#6B7280">only us</text>
+<rect x="396" y="6961" width="360" height="113" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="409" y="6983" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="409" y="7007" font-size="18" font-weight="600" fill="#6B4500">Monthly jobs on a schedule, on</text>
+<text x="409" y="7030" font-size="18" font-weight="600" fill="#6B4500">the day Owner picks</text>
+<text x="409" y="7061" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="24" y="7086" width="360" height="159" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="37" y="7108" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="37" y="7132" font-size="18" font-weight="600" fill="#6B4500">After each new version of an</text>
+<text x="37" y="7155" font-size="18" font-weight="600" fill="#6B4500">app, its page on</text>
+<text x="37" y="7178" font-size="18" font-weight="600" fill="#6B4500">summercloude.com is updated to</text>
+<text x="37" y="7201" font-size="18" font-weight="600" fill="#6B4500">match</text>
+<text x="37" y="7232" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="24" y="7267" width="732" height="40" rx="10" fill="#18181B"/>
+<text x="40" y="7294" font-size="19" font-weight="700" fill="#FFFFFF">Later</text>
+<text x="740" y="7293" font-size="15" fill="#D4D4D8" text-anchor="end">no version yet</text>
+<rect x="24" y="7319" width="360" height="182" rx="11" fill="#F0F0F2" stroke="#9A9AA3" stroke-width="2"/>
+<text x="37" y="7341" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">GO LIVE AND LEARN</text>
+<text x="37" y="7365" font-size="18" font-weight="600" fill="#3F3F46">After Owner&#x27;s yes, a fixed</text>
+<text x="37" y="7388" font-size="18" font-weight="600" fill="#3F3F46">tool sends a checked</text>
+<text x="37" y="7411" font-size="18" font-weight="600" fill="#3F3F46">submission to App Store</text>
+<text x="37" y="7434" font-size="18" font-weight="600" fill="#3F3F46">Connect; release, price and</text>
+<text x="37" y="7457" font-size="18" font-weight="600" fill="#3F3F46">withdraw follow</text>
+<text x="37" y="7488" font-size="13" fill="#6B7280">competitors not checked yet</text>
+<rect x="24" y="7523" width="732" height="40" rx="10" fill="#18181B"/>
+<text x="40" y="7550" font-size="19" font-weight="700" fill="#FFFFFF">Skipped</text>
+<text x="740" y="7549" font-size="15" fill="#D4D4D8" text-anchor="end">we decided not to</text>
+<rect x="24" y="7575" width="360" height="113" rx="11" fill="#FFFFFF" stroke="#C4C4CC" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="37" y="7597" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE BUILDS</text>
+<text x="37" y="7621" font-size="18" font-weight="600" fill="#8A8A93" text-decoration="line-through">Small fixes wait, ready, for</text>
+<text x="37" y="7644" font-size="18" font-weight="600" fill="#8A8A93" text-decoration="line-through">Owner&#x27;s check each morning</text>
+<rect x="37" y="7659" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="49" y="7675" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<rect x="396" y="7575" width="360" height="159" rx="11" fill="#FFFFFF" stroke="#C4C4CC" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="409" y="7597" font-size="12" font-weight="700" fill="#6B7280" letter-spacing="0.8">CLAUDE PROVES</text>
+<text x="409" y="7621" font-size="18" font-weight="600" fill="#8A8A93" text-decoration="line-through">Each night agents try every</text>
+<text x="409" y="7644" font-size="18" font-weight="600" fill="#8A8A93" text-decoration="line-through">feature, read errors and</text>
+<text x="409" y="7667" font-size="18" font-weight="600" fill="#8A8A93" text-decoration="line-through">reviews, and fix what broke on</text>
+<text x="409" y="7690" font-size="18" font-weight="600" fill="#8A8A93" text-decoration="line-through">their own copy</text>
+<rect x="409" y="7705" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="421" y="7721" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+</svg>

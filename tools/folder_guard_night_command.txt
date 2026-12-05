@@ -1,0 +1,10 @@
+set -e
+N=/Users/you/Summercloude/night-run
+[ -e "$N" ] && { echo "night-run already exists, stopping"; ls -la "$N"; exit 1; }
+mkdir -p "$N/.claude" "$N/copies" "$N/reports"
+git clone --no-local --quiet /Users/you/Summercloude/PlainTextEditor "$N/copies/easynotes-probe"
+echo "clone done: $(git -C "$N/copies/easynotes-probe" log --oneline -1)"
+echo "remotes:"; git -C "$N/copies/easynotes-probe" remote -v
+# hardlink check: count object files whose link count is above 1
+echo "hardlinked object files: $(find "$N/copies/easynotes-probe/.git/objects" -type f -links +1 | wc -l | tr -d ' ')"
+echo "copy has its own .claude folder: $([ -d "$N/copies/easynotes-probe/.claude" ] && echo yes || echo no)"

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="893" viewBox="0 0 1340 893" font-family="-apple-system, Helvetica, Arial, sans-serif">
+<rect width="1340" height="893" fill="#FFFFFF"/>
+<text x="26" y="43" font-size="23" font-weight="700" fill="#18181B">Receipt Keeper — feature map</text>
+<text x="26" y="67" font-size="14" fill="#52525B">11 features: 4 live (1 not proved), 6 to come that competitors already have, 1 skipped. Drawn 6 Dec 2026.</text>
+<text x="140" y="109" font-size="17" font-weight="700" fill="#18181B">Capture</text>
+<text x="376" y="109" font-size="17" font-weight="700" fill="#18181B">Organise</text>
+<text x="612" y="109" font-size="17" font-weight="700" fill="#18181B">Find</text>
+<text x="848" y="109" font-size="17" font-weight="700" fill="#18181B">Share</text>
+<text x="1084" y="109" font-size="17" font-weight="700" fill="#18181B">Account</text>
+<rect x="12" y="123" width="1316" height="204" rx="12" fill="#FAFAFB"/>
+<text x="26" y="155" font-size="16" font-weight="700" fill="#18181B">Version 1.0</text>
+<text x="26" y="174" font-size="13" fill="#6B7280">live</text>
+<rect x="136" y="135" width="216" height="96" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="149" y="161" font-size="15" font-weight="600" fill="#14532D">Scan a receipt</text>
+<rect x="149" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="161" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="178" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="190" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">B</text>
+<rect x="207" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="219" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">C</text>
+<text x="339" y="215" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 12 Nov</text>
+<rect x="136" y="241" width="216" height="70" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="149" y="267" font-size="15" font-weight="600" fill="#14532D">Import from photos</text>
+<rect x="149" y="279" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="161" y="295" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<text x="339" y="295" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 12 Nov</text>
+<rect x="372" y="135" width="216" height="70" rx="11" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="385" y="161" font-size="15" font-weight="600" fill="#14532D">Folders</text>
+<rect x="385" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="397" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="414" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="426" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">B</text>
+<text x="575" y="189" font-size="13" font-weight="600" fill="#15803D" text-anchor="end">✓ proved 10 Nov</text>
+<rect x="1080" y="135" width="216" height="70" rx="11" fill="#E3F4E8" stroke="#D92D20" stroke-width="3"/>
+<text x="1093" y="161" font-size="15" font-weight="600" fill="#14532D">Sign in with Apple</text>
+<rect x="1093" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="1105" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<rect x="1122" y="173" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="1134" y="189" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">B</text>
+<rect x="1179" y="173" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="1231" y="189" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<rect x="12" y="337" width="1316" height="118" rx="12" fill="#F3F4F6"/>
+<text x="26" y="369" font-size="16" font-weight="700" fill="#18181B">Version 1.1</text>
+<text x="26" y="388" font-size="13" fill="#6B7280">next</text>
+<rect x="136" y="349" width="216" height="90" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="149" y="375" font-size="15" font-weight="600" fill="#6B4500">Read the total</text>
+<text x="149" y="395" font-size="15" font-weight="600" fill="#6B4500">automatically</text>
+<rect x="149" y="407" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="161" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<rect x="178" y="407" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="190" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="207" y="407" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="219" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="608" y="349" width="216" height="90" rx="11" fill="#E1ECFB" stroke="#2F6FDB" stroke-width="2"/>
+<text x="621" y="375" font-size="15" font-weight="600" fill="#173F85">Search by shop or</text>
+<text x="621" y="395" font-size="15" font-weight="600" fill="#173F85">amount</text>
+<rect x="621" y="407" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="633" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<rect x="650" y="407" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="662" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="679" y="407" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="691" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="844" y="349" width="216" height="70" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="857" y="375" font-size="15" font-weight="600" fill="#6B4500">Export to PDF</text>
+<rect x="857" y="387" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="869" y="403" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<rect x="886" y="387" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="898" y="403" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="915" y="387" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="927" y="403" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="12" y="465" width="1316" height="98" rx="12" fill="#FAFAFB"/>
+<text x="26" y="497" font-size="16" font-weight="700" fill="#18181B">Version 1.2</text>
+<rect x="372" y="477" width="216" height="70" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="385" y="503" font-size="15" font-weight="600" fill="#6B4500">Tags</text>
+<rect x="385" y="515" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="397" y="531" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="414" y="515" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="426" y="531" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="844" y="477" width="216" height="70" rx="11" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="857" y="503" font-size="15" font-weight="600" fill="#6B4500">Monthly report</text>
+<rect x="857" y="515" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="869" y="531" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="12" y="573" width="1316" height="98" rx="12" fill="#F3F4F6"/>
+<text x="26" y="605" font-size="16" font-weight="700" fill="#18181B">Later</text>
+<text x="26" y="624" font-size="13" fill="#6B7280">no version yet</text>
+<rect x="1080" y="585" width="216" height="70" rx="11" fill="#F0F0F2" stroke="#9A9AA3" stroke-width="2"/>
+<text x="1093" y="611" font-size="15" font-weight="600" fill="#3F3F46">Sync across devices</text>
+<rect x="1093" y="623" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1105" y="639" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<rect x="1122" y="623" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1134" y="639" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<rect x="1151" y="623" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="1163" y="639" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="12" y="681" width="1316" height="98" rx="12" fill="#FAFAFB"/>
+<text x="26" y="713" font-size="16" font-weight="700" fill="#18181B">Skipped</text>
+<text x="26" y="732" font-size="13" fill="#6B7280">we decided not to</text>
+<rect x="844" y="693" width="216" height="70" rx="11" fill="#FFFFFF" stroke="#C4C4CC" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="857" y="719" font-size="15" font-weight="600" fill="#8A8A93" text-decoration="line-through">Team sharing</text>
+<rect x="857" y="731" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="869" y="747" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<rect x="26" y="799" width="22" height="18" rx="5" fill="#E3F4E8" stroke="#2E9B57" stroke-width="2"/>
+<text x="55" y="813" font-size="14" fill="#3F3F46">Live</text>
+<rect x="108" y="799" width="22" height="18" rx="5" fill="#E1ECFB" stroke="#2F6FDB" stroke-width="2"/>
+<text x="137" y="813" font-size="14" fill="#3F3F46">Being built</text>
+<rect x="244" y="799" width="22" height="18" rx="5" fill="#FFF1D6" stroke="#D48A00" stroke-width="2"/>
+<text x="273" y="813" font-size="14" fill="#3F3F46">Planned</text>
+<rect x="349" y="799" width="22" height="18" rx="5" fill="#F0F0F2" stroke="#9A9AA3" stroke-width="2"/>
+<text x="378" y="813" font-size="14" fill="#3F3F46">Idea, no version yet</text>
+<rect x="553" y="799" width="22" height="18" rx="5" fill="#FFFFFF" stroke="#C4C4CC" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="582" y="813" font-size="14" fill="#3F3F46">Skipped</text>
+<rect x="26" y="829" width="24" height="22" rx="11" fill="#3F3F46" stroke="#3F3F46" stroke-width="1.5"/>
+<text x="38" y="845" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="58" y="845" font-size="14" fill="#3F3F46">a competitor has it, we do not yet</text>
+<rect x="340" y="829" width="24" height="22" rx="11" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+<text x="352" y="845" font-size="13" font-weight="700" fill="#71717A" text-anchor="middle">A</text>
+<text x="372" y="845" font-size="14" fill="#3F3F46">a competitor has it too</text>
+<rect x="571" y="829" width="104" height="22" rx="11" fill="#D92D20"/>
+<text x="623" y="845" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">NOT PROVED</text>
+<text x="683" y="845" font-size="14" fill="#3F3F46">live, but no proof it works</text>
+<text x="26" y="877" font-size="14" font-weight="600" fill="#18181B">Competitors: A = Alpha Scan · B = Billfold · C = Cashbook</text>
+</svg>

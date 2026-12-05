@@ -1,0 +1,2 @@
+# a Swift type declaration (let key: P256.Signing.PrivateKey), not a secret; checked 5 Dec 2026
+tools/store-send/Sources/Network.swift:generic-api-key:9
